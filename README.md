@@ -46,4 +46,4 @@ Hardware released under [CERN-OHL-P v2](LICENSE).
 
 ---
 
-Designed by Saheem Ahamed · [Raytronix](https://www.linkedin.com/in/saheem-ahamed-77a66b1b0/)
+Designed by [Saheem Ahamed](https://www.linkedin.com/in/saheem-ahamed-77a66b1b0/) · [saheem424.github.io](https://saheem424.github.io)
