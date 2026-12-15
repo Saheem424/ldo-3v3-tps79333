@@ -1,0 +1,11 @@
+Ref,Qty,Value,Footprint,Notes
+U1,1,TPS79333-EP,SOT-23-5,"TI 200 mA low-noise LDO, 3.3 V fixed"
+C1,1,0.1uF,0805,Input decoupling
+C2,1,2.2uF,0805,"Output cap, ceramic (stability minimum)"
+C3,1,0.01uF,0805,"BP / noise-reduction cap, C0G or X7R"
+R1,1,649R,0805,Red LED current limit (VIN)
+R2,1,280R,0805,Green LED current limit (3V3)
+D1,1,LED Red,0805,Input power indicator
+D2,1,LED Green,0805,Output power indicator
+J1,1,1x02 header,2.54 mm,"VIN input (1 = VIN, 2 = GND)"
+J2,1,1x02 header,2.54 mm,"3V3 output (1 = 3V3, 2 = GND)"

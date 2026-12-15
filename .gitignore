@@ -1,0 +1,12 @@
+# KiCad backups, autosaves and locks
+*-backups/
+_autosave-*
+*.lck
+~*.lck
+fp-info-cache
+*.kicad_prl
+*.bak
+# Fab outputs (published under Releases)
+gerbers/
+*.zip
+.DS_Store
